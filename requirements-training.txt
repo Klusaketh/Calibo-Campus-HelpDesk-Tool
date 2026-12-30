@@ -1,0 +1,11 @@
+# Only needed to train or compare the two models again.
+-r requirements.txt
+pandas==2.2.3
+scikit-learn==1.8.0
+tensorflow-cpu==2.20.0 ; platform_system == "Linux"
+tensorflow==2.20.0 ; platform_system != "Linux"
+keras==3.16.0
+
+# Charts and the VS Code Jupyter kernel
+matplotlib==3.10.8
+ipykernel==6.30.1

@@ -1,0 +1,47 @@
+CALIBO   /   CAMPUS HELPDESK AI
+Student project for fictional requests
+
+EXPLORE THE TRAINING NOTEBOOK
+Extract the ZIP and open the project folder in VS Code. Install the Python
+and Jupyter extensions. Open Model_Training.ipynb to see the saved results.
+
+To train both models again, run this in the project terminal.
+
+    python -m pip install -r requirements-training.txt
+
+In the notebook, choose Select Kernel, select the same Python 3.12
+environment and click Run All. Keep UPDATE_APP = False to leave the
+included model unchanged. Try your own fictional message in section 07.
+
+OPEN IN A BROWSER
+Extract the whole ZIP, then open app/index.html. Keep the app folder together.
+Choose an example or type a message and click Analyze Ticket.
+The browser runs the included model offline.
+
+RUN IN VS CODE
+Open the extracted folder containing app.py. Choose a Python 3.12 interpreter.
+In Terminal > New Terminal, run these commands one at a time.
+
+    python -m pip install -r requirements.txt
+    python -m streamlit run app.py
+
+Open the Local URL printed in the terminal. Press Ctrl+C to stop the app.
+On Windows, if python is unavailable but the Python launcher is installed,
+replace python with py -3.12 in both commands.
+
+RETRAIN FROM THE TERMINAL
+The app already includes a trained model. To reproduce the experiment, run
+the following commands from the same folder. Training replaces app/model.js.
+
+    python -m pip install -r requirements-training.txt
+    python train.py --results results.json
+
+Restart Streamlit and refresh the browser after retraining. Evaluation.pdf
+describes the original comparison, model limitations and demo checks.
+
+PRIVACY
+Use fictional messages only. No ticket is submitted. Recent keeps up to ten
+messages in this tab until you clear the history or refresh the page.
+
+The Calibo logo and icon come from https://calibo.com/.
+DM Sans is bundled under the SIL Open Font License in app/assets/OFL.txt.
